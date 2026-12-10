@@ -20,6 +20,5 @@
 		<PackageReference Include="Microsoft.Msagl.Drawing" Version="1.1.6" />
 		<PackageReference Include="Microsoft.Msagl.GraphViewerGDI" Version="1.1.7" />
 		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
-		<PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
 	</ItemGroup>
 </Project>
